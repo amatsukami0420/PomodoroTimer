@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro Timer + Music</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Pomodoro Timer</h1>
+      <p class="subtitle">Focus better. Enjoy your breaks with Spotify or your own queue.</p>
+    </header>
+
+    <section class="controls card">
+      <div class="row">
+        <label>Focus (minutes)
+          <input id="focusMinutes" type="number" min="1" value="25">
+        </label>
+        <label>Break (minutes)
+          <input id="breakMinutes" type="number" min="1" value="5">
+        </label>
+        <label style="align-items:center; gap:8px;">
+          <span>Auto control music</span>
+          <input id="autoControl" type="checkbox">
+        </label>
+        <label style="align-items:center; gap:8px;">
+          <span>Open in Spotify app</span>
+          <input id="preferSpotifyApp" type="checkbox">
+        </label>
+      </div>
+      <div class="row">
+        <button id="startBtn" class="primary">Start</button>
+        <button id="stopBtn" class="danger">Stop</button>
+      </div>
+    </section>
+
+    <section class="status card">
+      <div class="status-line">
+        <span class="badge" id="phase">idle</span>
+        <span id="time">00:00</span>
+      </div>
+    </section>
+
+    <section class="music card">
+      <h2>Break Music</h2>
+      <div class="row">
+        <label class="grow">Spotify playlist URL (optional)
+          <input id="playlistUrl" type="url" placeholder="https://open.spotify.com/playlist/...">
+        </label>
+        <button id="savePlaylist" class="secondary">Save</button>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="row">
+        <label class="grow">Add song/link to queue
+          <input id="songUrl" type="url" placeholder="Paste any song URL (Spotify/YouTube/etc.)">
+        </label>
+        <button id="addSong" class="secondary">Add</button>
+        <button id="clearQueue" class="ghost">Clear queue</button>
+      </div>
+
+      <ul id="queue" class="queue"></ul>
+      <p class="hint">On each break start, the app opens your playlist; if none set, it opens the next link from the queue.</p>
+    </section>
+
+    <footer>
+      <p>Runs locally on your machine. Keep this tab open. </p>
+    </footer>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

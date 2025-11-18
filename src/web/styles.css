@@ -1,0 +1,26 @@
+:root{--bg:#0f1221;--card:#171a2e;--text:#e9ecff;--muted:#96a0c8;--accent:#7c9bff;--accent2:#56f1b9;--danger:#ff6b6b;--border:#232747}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#0b0e1a, #12152a);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;}
+.container{max-width:900px;margin:24px auto;padding:0 16px}
+header{margin-bottom:12px}
+h1{margin:0 0 6px;font-weight:800;letter-spacing:.3px}
+.subtitle{margin:0;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 16px;margin:14px 0;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+.row{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
+label{display:flex;flex-direction:column;gap:6px;font-size:.95rem;color:var(--muted)}
+input[type=number],input[type=url]{background:#0c1022;border:1px solid var(--border);color:var(--text);border-radius:10px;padding:10px 12px;min-width:120px;outline:none}
+input:focus{border-color:var(--accent)}
+button{border:1px solid var(--border);background:#0e1330;color:var(--text);padding:10px 16px;border-radius:10px;cursor:pointer;transition:transform .04s ease,background .2s}
+button:hover{transform:translateY(-1px)}
+button.primary{background:linear-gradient(135deg, var(--accent), #b284ff);border:none}
+button.secondary{background:linear-gradient(135deg, var(--accent2), #21c9c6);border:none;color:#00131a}
+button.danger{background:linear-gradient(135deg, var(--danger), #ff9a7f);border:none}
+button.ghost{background:transparent}
+.status-line{display:flex;justify-content:space-between;align-items:center;font-size:1.8rem}
+.badge{padding:6px 10px;border-radius:999px;background:#202545;border:1px solid var(--border);font-size:.9rem;color:var(--accent2);text-transform:uppercase;letter-spacing:1px}
+.divider{height:1px;background:var(--border);margin:10px 0}
+.queue{list-style:none;padding-left:0;margin:10px 0}
+.queue li{padding:8px 10px;border:1px dashed var(--border);border-radius:8px;margin:6px 0;color:var(--muted);background:#0c1022}
+.hint{color:var(--muted);font-size:.9rem}
+.grow{flex:1}
+footer{color:var(--muted);text-align:center;margin:18px 0}
